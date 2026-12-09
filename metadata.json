@@ -1,0 +1,6 @@
+{
+  "name": "KRAVT — Продюсерское и креативное агентство Юлии Кравченко",
+  "description": "Продюсерское агентство полного цикла KRAVT. Стратегия развития артистов, клипы (928M+ просмотров), SMM, Digital, PR и юридическая поддержка.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
